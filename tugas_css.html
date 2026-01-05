@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Latihan Layout</title>
+    <style>
+        /* Atur keseluruhan halaman */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header */
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 24px;
+        }
+
+        /* Navigasi dengan flexbox */
+        nav {
+            background-color: #2196F3;
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 20px;
+            color: white;
+        }
+
+        nav .logo {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        nav .menu a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 16px;
+        }
+
+        nav .menu a:hover {
+            text-decoration: underline;
+        }
+
+        /* Section utama dengan grid */
+        section {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 10px;
+            padding: 20px;
+            background-color: #f4f4f4;
+            min-height: 300px;
+        }
+
+        article {
+            background-color: #e7e7e7;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+
+        aside {
+            background-color: #d0d0d0;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>header</header>
+
+    <nav>
+        <div class="logo">logo</div>
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <section>
+        <article>
+            <h2>Article</h2>
+            <p>Ini adalah konten artikel. Anda dapat menambahkan paragraf, gambar, atau tabel yang menjelaskan sesuatu.</p>
+        </article>
+        <aside>
+            <h3>Aside</h3>
+            <p>Ini adalah bagian aside yang digunakan untuk informasi tambahan.</p>
+        </aside>
+    </section>
+
+    <footer>footer</footer>
+
+</body>
+</html>

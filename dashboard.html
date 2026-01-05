@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - kopi kenangan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Dashboard Menu Kopi Kenangan</h1>
+        <button id="Logout">Logout</button>
+
+        <h2>Tambah/edit produk</h2>
+        <form id="productFrom">
+            <input type="text" id="name" placeholder="Nama produk" required>
+            <input type="number" id="price" placeholder="Harga" required>
+            <textarea id="description" placeholder="Deskripsi"></textarea>
+            <button type="submit">Simpan</button>
+            <button type="button" id="cancelEdit" style="display: none;">Batal</button>
+        </form>
+        <h2>Daftar produk</h2>
+        <table id="productTable">
+            <thead>
+                <tr>
+                    
+                
+                    <th>Nama</th>
+                    <th>Harga</th>
+                    <th>Deskripsi</th>
+                    <th>Aksi</th>
+             </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
